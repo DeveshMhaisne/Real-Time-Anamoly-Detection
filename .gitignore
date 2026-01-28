@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+
+# ML / PyTorch
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Datasets / videos
+UCF-Crime/
+VIS/
+*.mp4
+*.avi
+*.gif
+
+# Outputs
+result/
+checkpoint/
+
+# Secrets
+.env
+key.txt
+
+# VS Code
+.vscode/
+
+.DS_Store
